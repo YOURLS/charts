@@ -213,20 +213,14 @@
     "mariadb": {
       "title": "MariaDB chart configuration",
       "description": "https://artifacthub.io/packages/helm/bitnami/mariadb",
-      "allOf": [
-        {
-          "$ref": "https://raw.githubusercontent.com/bitnami/charts/master/bitnami/mariadb/values.schema.json"
-        },
-        {
-          "properties": {
-            "enabled": {
-              "type": "boolean",
-              "default": true,
-              "description": "Deploy a MariaDB server to satisfy the application database"
-            }
-          }
+      "#$ref": "https://raw.githubusercontent.com/bitnami/charts/master/bitnami/mariadb/values.schema.json",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Deploy a MariaDB server to satisfy the application database"
         }
-      ]
+      }
     },
     "externalDatabase": {
       "type": "object",
