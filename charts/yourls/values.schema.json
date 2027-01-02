@@ -213,7 +213,7 @@
     "mariadb": {
       "title": "MariaDB chart configuration",
       "description": "https://artifacthub.io/packages/helm/bitnami/mariadb",
-      "#$ref": "https://raw.githubusercontent.com/bitnami/charts/master/bitnami/mariadb/values.schema.json"
+      "#$ref": "https://raw.githubusercontent.com/bitnami/charts/master/bitnami/mariadb/values.schema.json",
       "properties": {
         "enabled": {
           "type": "boolean",
